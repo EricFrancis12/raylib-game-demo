@@ -1,8 +1,6 @@
 #include <stdio.h>
 
-#include "raylib/raygui.h"
-#include "raylib/raylib.h"
-#include "raylib/raymath.h"
+#include "raylib.h"
 
 #include "arena.c"
 #include "strings.c"
